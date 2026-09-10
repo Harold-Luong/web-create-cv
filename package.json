@@ -9,7 +9,10 @@
     "preview": "vite preview",
     "lint": "eslint . --fix --cache",
     "fm": "prettier --write src/",
-    "test:cv-header": "node scripts/verify-cv-header.mjs"
+    "test:cv-header": "node scripts/verify-cv-header.mjs",
+    "test:cv-experience": "node scripts/verify-cv-experience.mjs",
+    "test:faang-example": "node scripts/verify-faang-example.mjs",
+    "test:interview": "node scripts/verify-interview.mjs"
   },
   "dependencies": {
     "modern-normalize": "^3.0.1",

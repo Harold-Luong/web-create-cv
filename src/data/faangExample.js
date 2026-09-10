@@ -1,0 +1,203 @@
+export const faangTheme = {
+  templateStyle: 'faang',
+  primaryColor: '#111827',
+  headerBackgroundColor: '#ffffff',
+  textColor: '#111827',
+  fontFamily: "Arial, 'Helvetica Neue', sans-serif",
+  fontSize: 13,
+  headerHeight: 26,
+  headerMarginTop: 0,
+  headerMarginRight: 0,
+  headerMarginBottom: 0,
+  headerMarginLeft: 0,
+  headerPaddingTop: 6,
+  headerPaddingRight: 15,
+  headerPaddingBottom: 4,
+  headerPaddingLeft: 15,
+  sectionGap: 14,
+  layout: 'one-column',
+  showSectionTitles: true,
+}
+
+export const faangExample = {
+  profile: {
+    fullName: 'LUONG NGUYEN DUC TRONG',
+    jobTitle: 'Software Engineer | Backend / Full-Stack',
+    address: 'Ho Chi Minh City, Vietnam',
+    phone: '0947787904',
+    email: 'ductrong.luongnguyen@gmail.com',
+    avatarUrl: '',
+    summary:
+      'Software Engineer with 3+ years of backend and full-stack experience using Java, Spring Boot, and Node.js. Currently developing a video ad analysis platform across AWS and GCP, focusing on REST APIs, asynchronous workflows, automated testing, and Vue 3 interfaces.',
+  },
+  skills: [],
+  skillGroups: [
+    { label: 'Languages', skills: 'Java, JavaScript, SQL, HTML, CSS' },
+    {
+      label: 'Backend',
+      skills: 'Spring Boot, Spring MVC, REST API, JPA/Hibernate, MyBatis, Node.js, Express.js',
+    },
+    { label: 'Security', skills: 'JWT, Authentication, Authorization, API Security, AWS IAM' },
+    { label: 'Databases', skills: 'PostgreSQL, MySQL, RDS, DynamoDB, Firebase/Firestore' },
+    { label: 'Frontend', skills: 'React, Vue 3, Thymeleaf, JSP, SASS, Ant Design' },
+    {
+      label: 'Testing',
+      skills:
+        'JUnit, Mockito, AssertJ, Spring Boot Test, Jest, Vitest, Nightwatch, Firestore Emulator',
+    },
+    {
+      label: 'Cloud & Infrastructure',
+      skills:
+        'AWS EC2, ALB, RDS, S3, CloudFront, Route 53, ACM, API Gateway, Lambda, WAF, Secrets Manager, ECS, ECR; Google Cloud Run, Cloud Storage, Cloud Scheduler',
+    },
+    {
+      label: 'DevOps & Tools',
+      skills: 'Docker, Jenkins, PM2, CI/CD Concepts, Git, GitHub, OpenAPI, Swagger',
+    },
+    {
+      label: 'Engineering',
+      skills:
+        'Object-Oriented Programming, SOLID, Design Patterns, Database Design, API Design, Agile/Scrum, Refactoring, Debugging, Code Review',
+    },
+    {
+      label: 'System Design',
+      skills:
+        'Modular Backends, Microservices Concepts, Database Ownership, Idempotency, Upload Lifecycle, Caching/CDN, Load Balancing, Rate Limiting',
+    },
+  ],
+  experience: [
+    {
+      id: 'faang-everise',
+      company: 'EVERISE VIETNAM',
+      position: 'Full-Stack Developer',
+      startDate: 'Nov 2022',
+      endDate: 'Present',
+      description: 'Ho Chi Minh City, Vietnam',
+      projects: [
+        {
+          id: 'faang-ads-video-analysis',
+          name: 'Ads Video Analysis — AWS / GCP',
+          role: 'Full-Stack Developer | Feb 2026 – Present',
+          link: '',
+          description: [
+            'Contributing to an ongoing video ad analysis platform for comparing predicted view rate, click performance, and brand lift. AWS manages reports and uploads; GCP coordinates asynchronous scoring jobs and results.',
+            '',
+            '• Developed Node.js/Express APIs to create and retrieve prediction jobs, persist job data in Firestore, and issue time-limited Google Cloud Storage signed URLs for MP4 uploads.',
+            '• Implemented a background result checker that reads scoring output from Google Cloud Storage and updates job status and scores in Firestore.',
+            '• Extracted shared job models, status enums, and Firestore data-access functions into job-lib to keep data handling consistent across services.',
+            '• Built Vue 3 workflows for report creation, multiple-video uploads to Amazon S3, and viewing and comparing video scores.',
+            '• Wrote Vitest tests for job models, enums, and data-access services, using Firestore Emulator with isolated test data to verify queries and state updates.',
+            '• Updated Dockerfiles and backend bundle configuration, and documented Cloud Scheduler setup for dispatch and result-checking jobs.',
+            '',
+            'Tech: JavaScript, Node.js, Express 5, Vue 3, Amazon S3, DynamoDB, Firestore, Google Cloud Storage, Cloud Run, Cloud Scheduler, Docker, esbuild, Vitest, Firestore Emulator',
+          ].join('\n'),
+        },
+        {
+          id: 'faang-uniqlo',
+          name: 'Fast Retailing / UNIQLO Marketing Platform',
+          role: 'Marketing Campaign Management Platform | Nov 2022 – Mar 2025',
+          link: '',
+          description: [
+            'Internal platform used by the Fast Retailing marketing team to create and manage advertising campaigns across channels including Google Ads and Facebook Ads.',
+            '',
+            '• Designed, documented, and implemented REST APIs for new product features.',
+            '• Analyzed existing backend functionality and identified opportunities for code simplification, refactoring, and maintainability improvements.',
+            '• Investigated and resolved system issues across application logic and existing features.',
+            '• Refactored backend code according to SOLID principles, removing redundant and obsolete implementation.',
+            '• Developed automated unit tests using JUnit, Mockito, AssertJ, and Spring Boot Test.',
+            '• Collaborated with stakeholders and Japanese clients to clarify requirements and propose solutions compatible with the existing system.',
+            '• Worked within an 8-member engineering team across backend and frontend development.',
+            '• Contributed to a production environment involving Docker and Jenkins-based CI/CD.',
+            '',
+            'Tech: Java, Spring Boot, MyBatis, PostgreSQL, Docker, Jenkins, Swagger, JUnit, Mockito, AssertJ, React, SASS, Webpack',
+          ].join('\n'),
+        },
+      ],
+    },
+    {
+      id: 'faang-fujinet',
+      company: 'FUJINET SYSTEMS',
+      position: 'Java Developer',
+      startDate: 'May 2021',
+      endDate: 'Nov 2021',
+      description: 'Ho Chi Minh City, Vietnam',
+      projects: [
+        {
+          id: 'faang-tobacco',
+          name: 'Tobacco Licensing System',
+          role: '',
+          link: '',
+          description: [
+            'Enterprise licensing system customized for users based on an existing Intra-mart platform.',
+            '',
+            '• Implemented business logic and SQL queries based on customer requirements.',
+            '• Developed features using Java Core, Intra-mart, and MySQL.',
+            '• Created and maintained SQL triggers for business requirements.',
+            '• Supported senior team members with database-related implementation and debugging.',
+            '• Participated in a 20-member engineering team and gained experience working within an enterprise development process.',
+            '',
+            'Tech: Java, Intra-mart, MySQL, JavaScript, jQuery, SQL',
+          ].join('\n'),
+        },
+      ],
+    },
+    {
+      id: 'faang-dhsoft',
+      company: 'DHSOFT',
+      position: 'React Intern',
+      startDate: 'Oct 2020',
+      endDate: 'May 2021',
+      description: '',
+      projects: [
+        {
+          id: 'faang-tasks',
+          name: 'Internal Task Management System',
+          role: '',
+          link: '',
+          description: [
+            'Internal task management platform supporting workflows such as Open, In Progress, Review, and Resolved.',
+            '',
+            '• Developed responsive frontend interfaces using React, Ant Design, and SASS.',
+            '• Integrated backend APIs and implemented JWT-based authentication.',
+            '• Improved frontend behavior and UI performance based on internal feedback.',
+            '• Worked within a 5-member development team.',
+            '',
+            'Tech: React, Ant Design, SASS, Node.js, JWT',
+          ].join('\n'),
+        },
+      ],
+    },
+    {
+      id: 'faang-fpt',
+      company: 'FPT SOFTWARE',
+      position: 'Java Intern',
+      startDate: 'Oct 2020',
+      endDate: 'May 2021',
+      description: '',
+      projects: [
+        {
+          id: 'faang-bus',
+          name: 'Bus Ticket Booking System',
+          role: '',
+          link: '',
+          description: [
+            '• Developed ticket booking CRUD features using Java, Spring MVC, JdbcTemplate, and JSP.',
+            '• Supported bug fixes and feature testing.',
+          ].join('\n'),
+        },
+      ],
+    },
+  ],
+  education: [
+    {
+      id: 'faang-education',
+      school: 'INDUSTRIAL UNIVERSITY OF HO CHI MINH CITY',
+      degree: 'Bachelor of Software Engineering',
+      startDate: 'Sep 2016',
+      endDate: 'Dec 2020',
+    },
+  ],
+  highlights: [],
+  projects: [],
+  certifications: [],
+}
